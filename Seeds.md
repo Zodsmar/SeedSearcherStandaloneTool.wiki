@@ -1,5 +1,10 @@
 # Seeds Found
 
+## All Biomes within 1000 Blocks of 0, 0 (1.16.2 Java)
+
+ * 182422741358481239
+ * 4948348675402271273
+
 ## All Biomes within 2048 Blocks of Spawn (1.14 Java)
 
 * 2583372187968070576
