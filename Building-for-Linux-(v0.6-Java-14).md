@@ -13,7 +13,5 @@ Delete gradle with sudo pacman -Rs gradle
 Enjoy!
 Hope that works for you!
 
-For the maintainers, this is essentially the same issues as issue #28 and #70. The difference between the solution mentioned above and the solution in the wiki is that gradle is installed via pacman, a linux package manager, as opposed to using ./gradlew. I'd highly recommend you publish a new version that was compiled with Java 14. That should fix many of the issues described recently for these unix-based systems.
-
 
 From Issues posted by: dylantknguyen
